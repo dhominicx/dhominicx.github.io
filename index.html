@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Dhomini Bezerra Picanço</title>
+  <link rel="icon" type="image" href="image/dhomini-bezerra-picanco-1x1.jpg">
   <style>
     body {
       margin: 0 auto;
@@ -24,13 +25,39 @@
     @media (max-width: 600px) {
       .topo { flex-direction: column; align-items: flex-start; }
     }
+
+    html { scroll-behavior: smooth; }
+
+    .lateral {
+      position: fixed;
+      top: 3rem;
+      left: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+    .lateral a { text-decoration: none; }
+
+    @media (max-width: 1100px) {
+      .lateral {
+        position: static;
+        flex-direction: row;
+        flex-wrap: wrap;
+        margin-bottom: 2rem;
+      }
+    }
   </style>
 </head>
 
 <body>
+  <nav class="lateral">
+    <a href="#experience">Experience</a>
+    <a href="#education">Education</a>
+    <a href="#projects">Projects</a>
+  </nav>
   <header class="topo">
     
-    <img src="dhomini-bezerra-picanco.jpg" alt="Foto de Dhomini">
+    <img src="image/dhomini-bezerra-picanco.jpg" alt="Foto de Dhomini">
     <div>
       <h1>Dhomini Bezerra Picanço</h1>
       <p>About: Computer Engineering and Embedded Systems students pursuing a Double Degree (Brazil - France). Interested in Computer Architecture and Digital Design, FPGA prototyping, and real-time systems.</p>
@@ -39,7 +66,7 @@
   </header>
 
   <main>
-    <h2>Experience</h2>
+    <h2 id="experience">Experience</h2>
     
     <article>
         <h3>Research Inter, TIMA Laboratory - Techniques of Informatics and Microelectronics for integrated systems Architecture</h3>
@@ -51,7 +78,7 @@
       <p>March 2024 - August 2025. 5G & IoT Research Group.</p>
     </article>
 
-    <h2>Education</h2>
+    <h2 id="education">Education</h2>
         
         <article>
           <h3>Msc. Embedded Systems, Polytech Grenoble - UGA - France (Double Degree)</h3>
@@ -69,7 +96,7 @@
         </article>
         
 
-    <h2>Projects</h2>
+    <h2 id="projects">Projects</h2>
     <ul>
       <li><a href="https://github.com/dhominicx/fpga-gcd-calculator">GCD Calculator on FPGA</a>: FPGA-based 16-bit Greatest Common Divisor (GCD) calculator implemented in VHDL on the Zybo Z7 board, featuring multiplexed 7-segment displays and synthesis using Xilinx Vivado.</li>
       <li><a href="https://github.com/dhominicx/miniprojet-unix-perceptron">MLP Implementation in C </a>: Implementation of a perceptron in C on UNIX/Linux, focusing on concurrent programming and inter-process communication. The project uses multiple processes, pipes, POSIX threads, mutexes, and semaphores to implement and synchronize the perceptron's computations.</li>
